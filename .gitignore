@@ -1,0 +1,6 @@
+/keys/
+/build/
+/tools/
+*.jks
+*.apk
+*.idsig
