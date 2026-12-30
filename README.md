@@ -85,4 +85,4 @@ Built by [@remidotgg](https://x.com/Remidotgg). Speech recognition by Telegram's
 
 ## License
 
-[MIT](LICENSE) for the app. The speech models keep their own licenses.
+[MIT](LICENSE) for the app. The speech models keep their own licenses, which are in [licenses](licenses).
